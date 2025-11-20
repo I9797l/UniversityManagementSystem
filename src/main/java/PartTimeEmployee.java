@@ -28,7 +28,7 @@ public class PartTimeEmployee extends Employee {
         this.hourlyRate = hourlyRate;
       }
 
-     public int getHoursWorked()
+     public int getHoursWorked() {
         return hoursWorked;
      }
 
