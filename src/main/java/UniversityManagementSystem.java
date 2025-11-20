@@ -22,6 +22,7 @@ public class UniversityManagementSystem {
 
             switch (choice) {
                 case 1:
+                    System.out.println("\n--- You chose: Add Student ---");
                     System.out.print("Enter student name: ");
                     String name = input.nextLine();
 
@@ -47,6 +48,7 @@ public class UniversityManagementSystem {
                     break;
 
                 case 2:
+                    System.out.println("\n--- You chose: Add Full-time Employee ---");
                     System.out.print("Enter Employee name: ");
                     String ftName = input.nextLine();
 
@@ -64,6 +66,7 @@ public class UniversityManagementSystem {
                     break;
 
                 case 3:
+                    System.out.println("\n--- You chose: Add Part-time Employee ---");
                     System.out.print("Enter Part-time Employee name: ");
                     String ptName = input.nextLine();
 
@@ -85,6 +88,7 @@ public class UniversityManagementSystem {
                     break;
 
                 case 4:
+                    System.out.println("\n--- You chose: Display All Records ---");
                     if (students.isEmpty() && employees.isEmpty()) {
                         System.out.println("No records yet.\n");
                     } else {
@@ -101,6 +105,7 @@ public class UniversityManagementSystem {
                     break;
 
                 case 5:
+                    System.out.println("\n--- You chose: Exit ---");
                     System.out.println("Goodbye!");
                     input.close();
                     System.exit(0);
