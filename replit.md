@@ -1,8 +1,8 @@
-# Project Documentation
+# University Management System
 
 ## Overview
 
-[This section should contain a high-level summary of what the project does, its primary purpose, and the problem it solves. Include the main technology stack used.]
+This is a console-based Java application for managing university records including students and employees. The system allows users to add students, full-time employees, and part-time employees, then display all records. Built with Java 11 and Maven for dependency management.
 
 ## User Preferences
 
@@ -10,31 +10,37 @@ Preferred communication style: Simple, everyday language.
 
 ## System Architecture
 
-### Frontend Architecture
-[Describe the frontend framework, component structure, state management approach, and routing strategy]
+### Application Structure
 
-### Backend Architecture
-[Describe the server framework, API design pattern (REST/GraphQL/etc.), middleware structure, and request handling flow]
-
-### Data Storage
-[Describe database choice, ORM/query builder used, schema design principles, and data access patterns]
-
-### Authentication & Authorization
-[Describe authentication mechanism, session/token management, authorization strategy, and user role handling]
+This is a console application built using Java with an object-oriented design pattern:
+- **Main Application**: UniversityManagementSystem.java - Entry point with menu-driven interface
+- **Base Classes**: Person.java (abstract base), Employee.java (abstract employee base)
+- **Entity Classes**: Student.java, FullTimeEmployee.java, PartTimeEmployee.java
+- **Data Storage**: In-memory ArrayLists for runtime storage
 
 ### Key Design Patterns
-[List and explain major architectural patterns employed, such as MVC, microservices, layered architecture, etc.]
 
-## External Dependencies
+- **Inheritance**: Person → Student, Person → Employee → (FullTimeEmployee, PartTimeEmployee)
+- **Polymorphism**: Abstract displayDetails() method implemented by all concrete classes
+- **Encapsulation**: Private fields with getter/setter methods
+- **Template Method**: Abstract calculateSalary() in Employee class
 
-### Third-Party Services
-[List external APIs, payment processors, email services, cloud storage, etc.]
+### Build & Run
 
-### Databases
-[Specify database systems, connection strategies, and backup/migration approaches]
+- **Build Tool**: Maven (pom.xml configured for Java 11)
+- **Compilation**: `mvn clean compile`
+- **Execution**: `java -cp target/classes UniversityManagementSystem`
+- **Workflow**: Automated via "Run Application" workflow
 
-### Development Tools
-[Note build tools, testing frameworks, CI/CD pipelines, and deployment platforms]
+## Recent Changes (November 20, 2025)
 
-### Libraries & Frameworks
-[Highlight critical dependencies and their purposes in the project]
+- Fixed multiple syntax errors in UniversityManagementSystem.java
+- Fixed missing brace in PartTimeEmployee.getHoursWorked()
+- Updated pom.xml to Java 11 for compatibility
+- Configured Maven workflow for automatic build and run
+
+## Libraries & Frameworks
+
+- Java Standard Library (java.util.Scanner, java.util.ArrayList)
+- Maven for dependency management
+- JUnit 4.12 (testing framework, currently not in use)
