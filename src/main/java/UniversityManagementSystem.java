@@ -67,10 +67,10 @@ public class UniversityManagementSystem {
 
                 case 3:
                     System.out.println("\n--- You chose: Add Part-time Employee ---");
-                    System.out.print("Enter Part-time Employee name: ");
+                    System.out.print("Enter Employee name: ");
                     String ptName = input.nextLine();
 
-                    System.out.print("Enter Part-time Employee ID: ");
+                    System.out.print("Enter Employee ID: ");
                     int ptId = input.nextInt();
                     input.nextLine();
 
