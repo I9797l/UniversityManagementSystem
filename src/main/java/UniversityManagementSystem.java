@@ -8,6 +8,14 @@ public class UniversityManagementSystem {
         ArrayList<Student> students = new ArrayList<>();
         ArrayList<Employee> employees = new ArrayList<>();
 
+        // Add sample students with technology courses
+        students.add(new Student("Alice Johnson", 1001, "Computer Science", 85.5));
+        students.add(new Student("Bob Smith", 1002, "Software Engineering", 92.0));
+        students.add(new Student("Carol Martinez", 1003, "Cyber Security", 78.3));
+        students.add(new Student("David Lee", 1004, "Data Science", 88.7));
+
+        System.out.println("Welcome! The system has been initialized with 4 sample technology students.");
+
         while (true) {
             System.out.println("\n University Management System ");
             System.out.println("1. Add Student");
