@@ -34,7 +34,6 @@ This is a console application built using Java with an object-oriented design pa
 
 ## Recent Changes (November 21, 2025)
 
-- Added 4 sample technology students during initialization (Computer Science, Software Engineering, Cyber Security, Data Science)
 - Added duplicate ID prevention across all students and employees
 - Added option confirmation messages to display user's choice before input
 - Fixed multiple syntax errors in UniversityManagementSystem.java
