@@ -30,6 +30,11 @@ public class UniversityManagementSystem {
                     int id = input.nextInt();
                     input.nextLine();
 
+                    if (isIdExists(id, students, employees)) {
+                        System.out.println("Error: ID " + id + " already exists! Please use a unique ID.\n");
+                        break;
+                    }
+
                     System.out.print("Enter course: ");
                     String course = input.nextLine();
 
@@ -56,6 +61,11 @@ public class UniversityManagementSystem {
                     int ftId = input.nextInt();
                     input.nextLine();
 
+                    if (isIdExists(ftId, students, employees)) {
+                        System.out.println("Error: ID " + ftId + " already exists! Please use a unique ID.\n");
+                        break;
+                    }
+
                     System.out.print("Enter monthly salary: ");
                     double salary = input.nextDouble();
                     input.nextLine();
@@ -73,6 +83,11 @@ public class UniversityManagementSystem {
                     System.out.print("Enter Employee ID: ");
                     int ptId = input.nextInt();
                     input.nextLine();
+
+                    if (isIdExists(ptId, students, employees)) {
+                        System.out.println("Error: ID " + ptId + " already exists! Please use a unique ID.\n");
+                        break;
+                    }
 
                     System.out.print("Enter hourly rate: ");
                     double hourlyRate = input.nextDouble();
@@ -116,5 +131,19 @@ public class UniversityManagementSystem {
                     break;
             }
         }
+    }
+
+    private static boolean isIdExists(int id, ArrayList<Student> students, ArrayList<Employee> employees) {
+        for (Student student : students) {
+            if (student.getId() == id) {
+                return true;
+            }
+        }
+        for (Employee employee : employees) {
+            if (employee.getId() == id) {
+                return true;
+            }
+        }
+        return false;
     }
 }

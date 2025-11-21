@@ -32,12 +32,15 @@ This is a console application built using Java with an object-oriented design pa
 - **Execution**: `java -cp target/classes UniversityManagementSystem`
 - **Workflow**: Automated via "Run Application" workflow
 
-## Recent Changes (November 20, 2025)
+## Recent Changes (November 21, 2025)
 
+- Added duplicate ID prevention across all students and employees
+- Added option confirmation messages to display user's choice before input
 - Fixed multiple syntax errors in UniversityManagementSystem.java
 - Fixed missing brace in PartTimeEmployee.getHoursWorked()
 - Updated pom.xml to Java 11 for compatibility
 - Configured Maven workflow for automatic build and run
+- Cleaned up root directory (removed unused Main.class)
 
 ## Libraries & Frameworks
 
