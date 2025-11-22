@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a console-based Java application for managing university records including students and employees. The system allows users to add students, full-time employees, and part-time employees, then display all records. Built with Java 11 and Maven for dependency management.
+This is a console-based Java application for managing university records including students and employees. The system allows users to add students, full-time employees, and part-time employees, then display all records. Built with Java.
 
 ## User Preferences
 
@@ -25,19 +25,6 @@ This is a console application built using Java with an object-oriented design pa
 - **Encapsulation**: Private fields with getter/setter methods
 - **Template Method**: Abstract calculateSalary() in Employee class
 
-### Build & Run
-
-- **Build Tool**: Maven (pom.xml configured for Java 11)
-- **Compilation**: `mvn clean compile`
-- **Execution**: `java -cp target/classes UniversityManagementSystem`
-- **Workflow**: Automated via "Run Application" workflow
-
-## Recent Changes
-
-### November 22, 2025
-- Added automatic sample data initialization with 4 students and technology courses
-- Sample students: Wajd AlShehri, Lara AlZahrani, Shadn AlFaris, Sara AlQahtani
-- Technology courses: Computer Programming, Web Development, Database Systems, Artificial Intelligence
 
 ### November 21, 2025
 - Added duplicate ID prevention across all students and employees
