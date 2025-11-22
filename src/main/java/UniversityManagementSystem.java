@@ -8,17 +8,11 @@ public class UniversityManagementSystem {
         ArrayList<Student> students = new ArrayList<>();
         ArrayList<Employee> employees = new ArrayList<>();
         ArrayList<Course> courses = new ArrayList<>();
-
-        courses.add(new Course("Introduction to AI", 3));
-        courses.add(new Course("Cybersecurity Basics", 4));
-        courses.add(new Course("Data Structures", 3));
-        courses.add(new Course("Web Development Fundamentals", 2));
-
-        System.out.println("Sample courses loaded successfully!");
-
+        
+        initializeSampleData(courses);
 
         while (true) {
-            System.out.println("\n   University Management System Menu   " ");
+            System.out.println("\n----- University Management System -----\n");
             System.out.println("1. Add Student");
             System.out.println("2. Add Full-time Employee");
             System.out.println("3. Add Part-time Employee");
@@ -140,6 +134,23 @@ public class UniversityManagementSystem {
                     break;
             }
         }
+    }
+
+    private static void initializeSampleData(ArrayList<Course> courses) {
+        courses.add(new Course("Computer Programming"));
+        courses.add(new Course("Web Development"));
+        courses.add(new Course("Database Systems"));
+        courses.add(new Course("Artificial Intelligence"));
+        
+        System.out.println("Sample Courses Initialized\n");
+        System.out.println("Loading sample courses...\n");
+        System.out.println("- Computer Programming");
+        System.out.println("- Web Development");
+        System.out.println("- Database Systems");
+        System.out.println("- Artificial Intelligence\n");
+        
+        System.out.println("Sample courses loaded successfully!");
+        System.out.println("\n----------------------------------------\n");
     }
 
     private static boolean isIdExists(int id, ArrayList<Student> students, ArrayList<Employee> employees) {
