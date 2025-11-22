@@ -14,10 +14,11 @@ public class UniversityManagementSystem {
         courses.add(new Course("Data Structures", 3));
         courses.add(new Course("Web Development Fundamentals", 2));
 
-        System.out.println("Techno sample courses loaded successfully!");
+        System.out.println("Sample courses loaded successfully!");
+
 
         while (true) {
-            System.out.println("\n University Management System ");
+            System.out.println("\n   University Management System Menu   " ");
             System.out.println("1. Add Student");
             System.out.println("2. Add Full-time Employee");
             System.out.println("3. Add Part-time Employee");
