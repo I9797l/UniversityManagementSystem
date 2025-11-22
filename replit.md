@@ -32,8 +32,14 @@ This is a console application built using Java with an object-oriented design pa
 - **Execution**: `java -cp target/classes UniversityManagementSystem`
 - **Workflow**: Automated via "Run Application" workflow
 
-## Recent Changes (November 21, 2025)
+## Recent Changes
 
+### November 22, 2025
+- Added automatic sample data initialization with 4 students and technology courses
+- Sample students: Wajd AlShehri, Lara AlZahrani, Shadn AlFaris, Sara AlQahtani
+- Technology courses: Computer Programming, Web Development, Database Systems, Artificial Intelligence
+
+### November 21, 2025
 - Added duplicate ID prevention across all students and employees
 - Added option confirmation messages to display user's choice before input
 - Fixed multiple syntax errors in UniversityManagementSystem.java

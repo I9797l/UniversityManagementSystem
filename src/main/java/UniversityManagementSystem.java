@@ -8,6 +8,8 @@ public class UniversityManagementSystem {
         ArrayList<Student> students = new ArrayList<>();
         ArrayList<Employee> employees = new ArrayList<>();
 
+        initializeSampleData(students);
+
         while (true) {
             System.out.println("\n University Management System ");
             System.out.println("1. Add Student");
@@ -131,6 +133,21 @@ public class UniversityManagementSystem {
                     break;
             }
         }
+    }
+
+    private static void initializeSampleData(ArrayList<Student> students) {
+        students.add(new Student("Wajd AlShehri", 240020746, "Computer Programming", 92.5));
+        students.add(new Student("Lara AlZahrani", 240033004, "Web Development", 88.0));
+        students.add(new Student("Shadn AlFaris", 240032047, "Database Systems", 85.5));
+        students.add(new Student("Sara AlQahtani", 240044055, "Artificial Intelligence", 90.0));
+        
+        System.out.println("\n=== Sample Data Initialized ===");
+        System.out.println("Added 4 students with technology courses:");
+        System.out.println("- Wajd AlShehri (Computer Programming)");
+        System.out.println("- Lara AlZahrani (Web Development)");
+        System.out.println("- Shadn AlFaris (Database Systems)");
+        System.out.println("- Sara AlQahtani (Artificial Intelligence)");
+        System.out.println("================================\n");
     }
 
     private static boolean isIdExists(int id, ArrayList<Student> students, ArrayList<Employee> employees) {
